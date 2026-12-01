@@ -64,18 +64,10 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
-nav:
-  - Home: index.md
-  - Start Here:
-      - Roadmap: roadmap.md
-      - Glossary: reference/glossary.md
-  - Episodes:
-      - episodes/index.md
-      - "Ep00 · Documentation setup": episodes/ep00-documentation-setup.md
 
 extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/JakkedTechBro
-    # - icon: fontawesome/brands/discord
-    #   link: https://discord.gg/YOUR-INVITE
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/Zejz7MxvzC
