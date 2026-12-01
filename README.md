@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://jakkedtechbro.github.io/Homelab-Zero-2-Hero/"><img src="https://img.shields.io/badge/📘_Guide_site-read_online-22D3EE?style=for-the-badge&labelColor=0E1116" alt="Guide site"></a>
   <a href="https://github.com/JakkedTechBro/Homelab-Zero-2-Hero/discussions"><img src="https://img.shields.io/badge/💬_Discussions-ask_anything-22D3EE?style=for-the-badge&labelColor=0E1116" alt="Discussions"></a>
-  <!-- <a href="https://discord.gg/YOUR-INVITE"><img src="https://img.shields.io/badge/Discord-join_the_crew-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0E1116" alt="Discord"></a> -->
+  <a href="https://discord.gg/Zejz7MxvzC"><img src="https://img.shields.io/badge/Discord-join_the_crew-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0E1116" alt="Discord"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-F5F7FA?style=for-the-badge&labelColor=0E1116" alt="MIT license"></a>
 </p>
 
@@ -34,12 +34,13 @@ You don't need a lab, a rack or any experience to start. If you can follow a rec
 |---|---|---|---|
 | 00 | Documentation setup (behind the scenes) | [📘 Guide](docs/episodes/ep00-documentation-setup.md) | Coming soon |
 | 01 | Trailer | — | [🎬 Watch](https://www.instagram.com/reel/Df0bnVlvBBL/) |
+| 02 | Design and 3D print the rack | [📘 Guide](docs/episodes/ep02-rack-design.md) | [🎬 Watch](https://www.instagram.com/reel/DgahttshO_i/) |
 
 ## 🗺️ Roadmap
 
 | Phase | | Status |
 |---|---|---|
-| **0** | The corner | 2 of 4 unlocked |
+| **0** | The corner | 3 of 4 unlocked |
 | **1** | Hardware and network | 🔒 6 episodes |
 | **2** | Services | 🔒 6 episodes |
 | **3** | Security | 🔒 3 episodes |

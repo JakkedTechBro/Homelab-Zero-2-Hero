@@ -10,7 +10,7 @@ flowchart LR
 
 | Phase | | Status |
 |---|---|---|
-| **0** | The corner | 2 of 4 unlocked |
+| **0** | The corner | 3 of 4 unlocked |
 | **1** | Hardware and network | 🔒 6 episodes |
 | **2** | Services | 🔒 6 episodes |
 | **3** | Security | 🔒 3 episodes |
@@ -23,3 +23,4 @@ flowchart LR
 
 - **00** · [Documentation setup (behind the scenes)](episodes/ep00-documentation-setup.md)
 - **01** · Trailer · [🎬 Watch](https://www.instagram.com/reel/Df0bnVlvBBL/)
+- **02** · [Design and 3D print the rack](episodes/ep02-rack-design.md) · [🎬 Watch](https://www.instagram.com/reel/DgahttshO_i/)
